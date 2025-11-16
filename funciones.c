@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 #include <string.h>
 #include "funciones.h" // Archivo de cabecera con constantes y prototipos
